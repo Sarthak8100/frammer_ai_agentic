@@ -1,0 +1,18 @@
+langgraph>=0.2.60
+langchain-core>=0.3
+langchain-google-genai>=2.0
+pydantic>=2.5
+pandas>=2.1
+python-dotenv>=1.0
+fastapi>=0.110
+
+# Chat memory in Postgres (falls back to in-process memory without these)
+langgraph-checkpoint-postgres>=2.0
+psycopg[binary]>=3.1
+psycopg-pool>=3.2
+
+# Optional: semantic retrieval for schema/KPI RAG (keyword fallback is used without it)
+chromadb>=0.5
+
+# Tests
+pytest>=7.4

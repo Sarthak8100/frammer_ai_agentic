@@ -1,0 +1,4 @@
+.chroma_cache/
+*.building
+__pycache__/
+.pytest_cache/
